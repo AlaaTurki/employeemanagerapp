@@ -1,0 +1,29 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ / IDE
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Node / Angular
+node_modules/
+dist/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Build outputs
+/dist/
